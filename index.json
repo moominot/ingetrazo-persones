@@ -821,6 +821,90 @@
    "md5": "02266b95ab6dcf01edb5a0c25328b79e",
    "avatar": "Male_Adult_12",
    "animation": "m_gestic_listen_neutral_01"
+  },
+  {
+   "id": "man-phone-sitting",
+   "name": "Man sitting, looking at his phone",
+   "names": {
+    "ca": "Home assegut mirant el mòbil",
+    "es": "Hombre sentado mirando el móvil"
+   },
+   "categories": [
+    "Men",
+    "Sitting"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1083404,
+   "md5": "cba5130e15d05152d83cedfd6f113501",
+   "avatar": "Male_Adult_08",
+   "animation": "m_cell_phone_textmessage"
+  },
+  {
+   "id": "woman-grey-top-dancing",
+   "name": "Woman dancing, grey top",
+   "names": {
+    "ca": "Dona que balla, samarreta grisa",
+    "es": "Mujer bailando, camiseta gris"
+   },
+   "categories": [
+    "Women",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1125120,
+   "md5": "e5a9b8c9454a2ab66167833d472d7a45",
+   "avatar": "Sports_Female_02",
+   "animation": "f_dancing_cool"
+  },
+  {
+   "id": "man-dark-shirt-dancing",
+   "name": "Man dancing, dark shirt",
+   "names": {
+    "ca": "Home que balla, camisa fosca",
+    "es": "Hombre bailando, camisa oscura"
+   },
+   "categories": [
+    "Men",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 610236,
+   "md5": "cc832baff626b78e5f8f340f64698000",
+   "avatar": "Male_Adult_11",
+   "animation": "m_dancing_silly"
+  },
+  {
+   "id": "woman-ballet-dancer",
+   "name": "Ballet dancer, arms up",
+   "names": {
+    "ca": "Ballarina de ballet, braços enlaire",
+    "es": "Bailarina de ballet, brazos en alto"
+   },
+   "categories": [
+    "Women",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1079232,
+   "md5": "3e33bf0074654c46ec9930d7ad9b039e",
+   "avatar": "Sports_Female_02",
+   "animation": "f_idle_neutral_01"
   }
  ]
 }

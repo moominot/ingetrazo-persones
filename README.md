@@ -1,6 +1,6 @@
 # People for IngeTrazo
 
-Thirty-nine light 3D people (0.6 to 1.6 MB each, under 9,000 triangles) to give scale and life to architectural drawings: standing, walking, sitting, crouching and lying, with children running and playing. The **Library** extension of IngeTrazo can list them and fetch each one when it is used.
+Forty-three light 3D people (0.6 to 1.6 MB each, under 9,000 triangles) to give scale and life to architectural drawings: standing, walking, sitting, crouching and lying, with children running and playing, and people dancing. The **Library** extension of IngeTrazo can list them and fetch each one when it is used.
 
 ![The people](preview.jpg)
 
