@@ -1,0 +1,427 @@
+{
+ "version": 1,
+ "license": "MIT",
+ "credit": "Microsoft Rocketbox Avatar Library, (c) 2020 Microsoft",
+ "people": [
+  {
+   "id": "woman-pink-blazer-talking",
+   "name": "Woman talking, pink blazer",
+   "names": {
+    "ca": "Dona que parla, americana rosa",
+    "es": "Mujer hablando, americana rosa"
+   },
+   "categories": [
+    "Women",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1285684,
+   "md5": "ca4bf8343d597c3f4fffe5bc658113e7",
+   "avatar": "Female_Adult_05",
+   "animation": "f_gestic_talk_neutral_01"
+  },
+  {
+   "id": "man-vest-listening",
+   "name": "Man listening, beige vest",
+   "names": {
+    "ca": "Home que escolta, armilla beix",
+    "es": "Hombre escuchando, chaleco beis"
+   },
+   "categories": [
+    "Men",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1256308,
+   "md5": "a6a5b38e0085231075a6e848499d0735",
+   "avatar": "Male_Adult_05",
+   "animation": "m_gestic_listen_neutral_01"
+  },
+  {
+   "id": "man-shirt-walking",
+   "name": "Man walking, grey shirt",
+   "names": {
+    "ca": "Home que camina, camisa grisa",
+    "es": "Hombre caminando, camisa gris"
+   },
+   "categories": [
+    "Men",
+    "Walking"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 671388,
+   "md5": "168f8e8b2bf41adca23f85a2a4061927",
+   "avatar": "Male_Adult_14",
+   "animation": "m_walk_neutral_01"
+  },
+  {
+   "id": "woman-cardigan-walking",
+   "name": "Woman walking, knit cardigan",
+   "names": {
+    "ca": "Dona que camina, jaqueta de punt",
+    "es": "Mujer caminando, chaqueta de punto"
+   },
+   "categories": [
+    "Women",
+    "Walking"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1475752,
+   "md5": "845806ef139a2cc9487c5b62ed6e9133",
+   "avatar": "Female_Adult_14",
+   "animation": "f_walk_neutral_01"
+  },
+  {
+   "id": "woman-dress-sitting",
+   "name": "Woman sitting, brown dress",
+   "names": {
+    "ca": "Dona asseguda, vestit marró",
+    "es": "Mujer sentada, vestido marrón"
+   },
+   "categories": [
+    "Women",
+    "Sitting"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1211516,
+   "md5": "e2d82aaa94296a73d43d2dca9ffe188a",
+   "avatar": "Female_Adult_11",
+   "animation": "f_sit_chair_idle_neutral_01"
+  },
+  {
+   "id": "man-sweater-sitting",
+   "name": "Man sitting, beige sweater",
+   "names": {
+    "ca": "Home assegut, jersei beix",
+    "es": "Hombre sentado, jersey beis"
+   },
+   "categories": [
+    "Men",
+    "Sitting"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1125188,
+   "md5": "38755d1657bd2266e9dd16a09c7561f5",
+   "avatar": "Male_Adult_02",
+   "animation": "m_sit_chair_idle_relaxed_01"
+  },
+  {
+   "id": "woman-suit-listening",
+   "name": "Woman listening, dark suit",
+   "names": {
+    "ca": "Dona que escolta, vestit jaqueta",
+    "es": "Mujer escuchando, traje oscuro"
+   },
+   "categories": [
+    "Women",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1167168,
+   "md5": "9024cce9394a4d9d07b0f31e856e4f1c",
+   "avatar": "Business_Female_01",
+   "animation": "f_gestic_listen_relaxed_01"
+  },
+  {
+   "id": "woman-red-blazer-sitting",
+   "name": "Woman sitting, dark red blazer",
+   "names": {
+    "ca": "Dona asseguda, americana granat",
+    "es": "Mujer sentada, americana granate"
+   },
+   "categories": [
+    "Women",
+    "Sitting"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1592940,
+   "md5": "3b698ff31c56b9059b1260085ea77daf",
+   "avatar": "Business_Female_02",
+   "animation": "f_sit_chair_idle_look_around"
+  },
+  {
+   "id": "man-suit-walking",
+   "name": "Man walking, blue suit",
+   "names": {
+    "ca": "Home que camina, vestit blau",
+    "es": "Hombre caminando, traje azul"
+   },
+   "categories": [
+    "Men",
+    "Walking"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 905328,
+   "md5": "f049683eb5167f48f94fc9965c4e0dd3",
+   "avatar": "Business_Male_02",
+   "animation": "m_walk_neutral_02"
+  },
+  {
+   "id": "man-tie-thinking",
+   "name": "Man thinking, shirt and tie",
+   "names": {
+    "ca": "Home que pensa, camisa i corbata",
+    "es": "Hombre pensando, camisa y corbata"
+   },
+   "categories": [
+    "Men",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 650140,
+   "md5": "2022b92040c585e847066fb5f48716cf",
+   "avatar": "Business_Male_07",
+   "animation": "m_gestic_thoughtful_01"
+  },
+  {
+   "id": "woman-pink-shirt-sitting",
+   "name": "Woman sitting, pink shirt",
+   "names": {
+    "ca": "Dona asseguda, camisa rosa",
+    "es": "Mujer sentada, camisa rosa"
+   },
+   "categories": [
+    "Women",
+    "Sitting"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1243608,
+   "md5": "f058d09e1d47de6fe4a205fe168c3d1b",
+   "avatar": "Female_Adult_01",
+   "animation": "f_sit_chair_gestic_thoughtful"
+  },
+  {
+   "id": "woman-skirt-walking",
+   "name": "Woman walking, denim skirt",
+   "names": {
+    "ca": "Dona que camina, faldilla texana",
+    "es": "Mujer caminando, falda vaquera"
+   },
+   "categories": [
+    "Women",
+    "Walking"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1163244,
+   "md5": "f8687d18b6519fff62d34cbb158449a3",
+   "avatar": "Female_Adult_02",
+   "animation": "f_walk_slow_01"
+  },
+  {
+   "id": "woman-brown-blazer-waiting",
+   "name": "Woman waiting, brown blazer",
+   "names": {
+    "ca": "Dona que espera, americana marró",
+    "es": "Mujer esperando, americana marrón"
+   },
+   "categories": [
+    "Women",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1236752,
+   "md5": "3634b6c95fe746f40eeffff6de0a0e39",
+   "avatar": "Female_Adult_07",
+   "animation": "f_idle_waiting_01"
+  },
+  {
+   "id": "woman-green-top-talking",
+   "name": "Woman talking, green top",
+   "names": {
+    "ca": "Dona que parla, samarreta verda",
+    "es": "Mujer hablando, camiseta verde"
+   },
+   "categories": [
+    "Women",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1165056,
+   "md5": "a8e99c359d6bd9da5f785c6b7a8d925b",
+   "avatar": "Female_Adult_17",
+   "animation": "f_gestic_talk_relaxed_01"
+  },
+  {
+   "id": "man-grey-jacket-waiting",
+   "name": "Man waiting, grey jacket",
+   "names": {
+    "ca": "Home que espera, americana grisa",
+    "es": "Hombre esperando, americana gris"
+   },
+   "categories": [
+    "Men",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 980808,
+   "md5": "1ba9816fca094dbf5153de3dcee7cffc",
+   "avatar": "Male_Adult_07",
+   "animation": "m_idle_waiting_01"
+  },
+  {
+   "id": "man-blue-shirt-sitting",
+   "name": "Man sitting, blue shirt",
+   "names": {
+    "ca": "Home assegut, camisa blava",
+    "es": "Hombre sentado, camisa azul"
+   },
+   "categories": [
+    "Men",
+    "Sitting"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1079916,
+   "md5": "6cd58e55941368b6bd5b8c8b4bce1157",
+   "avatar": "Male_Adult_08",
+   "animation": "m_sit_chair_idle_neutral_01"
+  },
+  {
+   "id": "man-denim-jacket-strolling",
+   "name": "Man strolling, denim jacket",
+   "names": {
+    "ca": "Home que passeja, jaqueta texana",
+    "es": "Hombre paseando, chaqueta vaquera"
+   },
+   "categories": [
+    "Men",
+    "Walking"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 739976,
+   "md5": "2d27a6e3436be23b62e7fe3277ab58e2",
+   "avatar": "Male_Adult_12",
+   "animation": "m_walk_stroll_01"
+  },
+  {
+   "id": "man-argyle-presenting",
+   "name": "Man pointing something out, argyle cardigan",
+   "names": {
+    "ca": "Home que ensenya, jaqueta de rombes",
+    "es": "Hombre señalando, chaqueta de rombos"
+   },
+   "categories": [
+    "Men",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 706932,
+   "md5": "ff1d0ef11b56a75b8d89e3dc9944b5b2",
+   "avatar": "Male_Adult_13",
+   "animation": "m_gestic_presentation_left_01"
+  },
+  {
+   "id": "girl-looking",
+   "name": "Girl looking around",
+   "names": {
+    "ca": "Nina que mira",
+    "es": "Niña mirando"
+   },
+   "categories": [
+    "Children",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 677068,
+   "md5": "54350eada83b904b3e63747193ec62a7",
+   "avatar": "Female_Child_01",
+   "animation": "f_idle_look_around_01"
+  },
+  {
+   "id": "boy-looking",
+   "name": "Boy looking around",
+   "names": {
+    "ca": "Nin que mira",
+    "es": "Niño mirando"
+   },
+   "categories": [
+    "Children",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 665968,
+   "md5": "e9138ff604eda315355d81a0cb05d428",
+   "avatar": "Male_Child_01",
+   "animation": "m_idle_look_around_01"
+  }
+ ]
+}
