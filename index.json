@@ -64,7 +64,18 @@
    "size": 671388,
    "md5": "168f8e8b2bf41adca23f85a2a4061927",
    "avatar": "Male_Adult_14",
-   "animation": "m_walk_neutral_01"
+   "animation": "m_walk_neutral_01",
+   "walk": {
+    "size": 850728,
+    "md5": "d0523890999db854a903ef8744d026ae",
+    "cycle": {
+     "stride": 1.214,
+     "frames": 36,
+     "fps": 30,
+     "speed": 1.012,
+     "forward": "-Y"
+    }
+   }
   },
   {
    "id": "woman-cardigan-walking",
@@ -85,7 +96,18 @@
    "size": 1475752,
    "md5": "845806ef139a2cc9487c5b62ed6e9133",
    "avatar": "Female_Adult_14",
-   "animation": "f_walk_neutral_01"
+   "animation": "f_walk_neutral_01",
+   "walk": {
+    "size": 1686948,
+    "md5": "311ec2c2935cca94ecc076ce1eb61c3c",
+    "cycle": {
+     "stride": 1.4565,
+     "frames": 36,
+     "fps": 30,
+     "speed": 1.214,
+     "forward": "-Y"
+    }
+   }
   },
   {
    "id": "woman-dress-sitting",
@@ -190,7 +212,18 @@
    "size": 905328,
    "md5": "f049683eb5167f48f94fc9965c4e0dd3",
    "avatar": "Business_Male_02",
-   "animation": "m_walk_neutral_02"
+   "animation": "m_walk_neutral_02",
+   "walk": {
+    "size": 1060152,
+    "md5": "28cea95ddee6bcda2f09e3eefcc82e7a",
+    "cycle": {
+     "stride": 1.4383,
+     "frames": 32,
+     "fps": 30,
+     "speed": 1.348,
+     "forward": "-Y"
+    }
+   }
   },
   {
    "id": "man-tie-thinking",
@@ -253,7 +286,18 @@
    "size": 1163244,
    "md5": "f8687d18b6519fff62d34cbb158449a3",
    "avatar": "Female_Adult_02",
-   "animation": "f_walk_slow_01"
+   "animation": "f_walk_slow_01",
+   "walk": {
+    "size": 1358496,
+    "md5": "44e2b1066bfa3ca82d6a5b137bcc0cfa",
+    "cycle": {
+     "stride": 1.3309,
+     "frames": 45,
+     "fps": 30,
+     "speed": 0.887,
+     "forward": "-Y"
+    }
+   }
   },
   {
    "id": "woman-brown-blazer-waiting",
@@ -358,7 +402,18 @@
    "size": 739976,
    "md5": "2d27a6e3436be23b62e7fe3277ab58e2",
    "avatar": "Male_Adult_12",
-   "animation": "m_walk_stroll_01"
+   "animation": "m_walk_stroll_01",
+   "walk": {
+    "size": 933180,
+    "md5": "3ba03e164dd112cf561d0f41d5b8a72e",
+    "cycle": {
+     "stride": 1.086,
+     "frames": 47,
+     "fps": 30,
+     "speed": 0.693,
+     "forward": "-Y"
+    }
+   }
   },
   {
    "id": "man-argyle-presenting",
@@ -442,7 +497,18 @@
    "size": 662096,
    "md5": "327e38c7d4d776c26822ec4a0b00f501",
    "avatar": "Male_Child_02",
-   "animation": "m_run_neutral"
+   "animation": "m_run_neutral",
+   "walk": {
+    "size": 846356,
+    "md5": "72c1608ed9919ebfae0ce6622ff83d33",
+    "cycle": {
+     "stride": 2.3573,
+     "frames": 23,
+     "fps": 30,
+     "speed": 3.075,
+     "forward": "-Y"
+    }
+   }
   },
   {
    "id": "girl-running",
@@ -463,7 +529,18 @@
    "size": 677068,
    "md5": "ef9aad1c2dac553a5de45ae8db0d9c7e",
    "avatar": "Female_Child_01",
-   "animation": "f_run_neutral_01"
+   "animation": "f_run_neutral_01",
+   "walk": {
+    "size": 865936,
+    "md5": "c0dfc0e828472b5b19f0a5b1098292d1",
+    "cycle": {
+     "stride": 2.12,
+     "frames": 23,
+     "fps": 30,
+     "speed": 2.765,
+     "forward": "-Y"
+    }
+   }
   },
   {
    "id": "girl-headscarf-running",
@@ -484,7 +561,18 @@
    "size": 651364,
    "md5": "bea365f06c9f6a7e225fb15980adf04d",
    "avatar": "Female_Child_02",
-   "animation": "f_run_neutral"
+   "animation": "f_run_neutral",
+   "walk": {
+    "size": 831996,
+    "md5": "9a173ff2aec7a30612caeb2351fe2b4f",
+    "cycle": {
+     "stride": 2.631,
+     "frames": 25,
+     "fps": 30,
+     "speed": 3.157,
+     "forward": "-Y"
+    }
+   }
   },
   {
    "id": "boy-arms-up-playing",
@@ -905,6 +993,195 @@
    "md5": "3e33bf0074654c46ec9930d7ad9b039e",
    "avatar": "Sports_Female_02",
    "animation": "f_idle_neutral_01"
+  },
+  {
+   "id": "couple-holding-hands",
+   "name": "Couple walking hand in hand",
+   "names": {
+    "ca": "Parella caminant de la mà",
+    "es": "Pareja caminando de la mano"
+   },
+   "categories": [
+    "Groups",
+    "Walking"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 2624436,
+   "md5": "df034a73bba3b0be815a06426a9830ac",
+   "avatar": "Male_Adult_05+Female_Adult_11",
+   "animation": ""
+  },
+  {
+   "id": "couple-handshake",
+   "name": "Two people shaking hands",
+   "names": {
+    "ca": "Dues persones fent una encaixada",
+    "es": "Dos personas dándose la mano"
+   },
+   "categories": [
+    "Groups",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 2215920,
+   "md5": "86b85374910398db2489fec166ddceb4",
+   "avatar": "Business_Male_02+Business_Female_01",
+   "animation": ""
+  },
+  {
+   "id": "couple-hug",
+   "name": "Couple hugging",
+   "names": {
+    "ca": "Parella abraçada",
+    "es": "Pareja abrazada"
+   },
+   "categories": [
+    "Groups",
+    "Standing"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 2034120,
+   "md5": "e9aa6adda80473af36577a02279f57d0",
+   "avatar": "Male_Adult_14+Female_Adult_07",
+   "animation": ""
+  },
+  {
+   "id": "mother-child-hand-in-hand",
+   "name": "Mother and son hand in hand",
+   "names": {
+    "ca": "Mare i fill de la mà",
+    "es": "Madre e hijo de la mano"
+   },
+   "categories": [
+    "Groups",
+    "Walking"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1996568,
+   "md5": "448ecd545c9fdf2ec6e061ff540c9dd8",
+   "avatar": "Female_Adult_01+Male_Child_01",
+   "animation": ""
+  },
+  {
+   "id": "man-walking-dog",
+   "name": "Man walking a beagle",
+   "names": {
+    "ca": "Home passejant un beagle",
+    "es": "Hombre paseando un beagle"
+   },
+   "categories": [
+    "Groups",
+    "Walking"
+   ],
+   "tags": [
+    "people",
+    "person",
+    "Rocketbox"
+   ],
+   "size": 1470408,
+   "md5": "e54f403451c9e071256fa7377c8a07a2",
+   "avatar": "Dog_GermanShepard_01",
+   "animation": ""
+  },
+  {
+   "id": "dog-beagle",
+   "name": "Beagle standing",
+   "names": {
+    "ca": "Beagle dret",
+    "es": "Beagle de pie"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "dog",
+    "Rocketbox"
+   ],
+   "size": 264632,
+   "md5": "f228d88dd24dbf767bf605ccd267cfa2",
+   "avatar": "Dog_Beagle_01",
+   "animation": ""
+  },
+  {
+   "id": "dog-beagle-walking",
+   "name": "Beagle walking",
+   "names": {
+    "ca": "Beagle caminant",
+    "es": "Beagle caminando"
+   },
+   "categories": [
+    "Animals",
+    "Walking"
+   ],
+   "tags": [
+    "animal",
+    "dog",
+    "Rocketbox"
+   ],
+   "size": 264644,
+   "md5": "b7f9302d3827fde9ba865d9880e313a1",
+   "avatar": "Dog_Beagle_01",
+   "animation": ""
+  },
+  {
+   "id": "dog-german-shepherd",
+   "name": "German shepherd standing",
+   "names": {
+    "ca": "Pastor alemany dret",
+    "es": "Pastor alemán de pie"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "dog",
+    "Rocketbox"
+   ],
+   "size": 269052,
+   "md5": "6358ff21797258f6e9f750af9daf2add",
+   "avatar": "Dog_GermanShepard_01",
+   "animation": ""
+  },
+  {
+   "id": "dog-german-shepherd-walking",
+   "name": "German shepherd walking",
+   "names": {
+    "ca": "Pastor alemany caminant",
+    "es": "Pastor alemán caminando"
+   },
+   "categories": [
+    "Animals",
+    "Walking"
+   ],
+   "tags": [
+    "animal",
+    "dog",
+    "Rocketbox"
+   ],
+   "size": 269068,
+   "md5": "48798c5e0dbf3d3d214d36e90e8f07dd",
+   "avatar": "Dog_GermanShepard_01",
+   "animation": ""
   }
  ]
 }
