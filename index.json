@@ -1010,8 +1010,8 @@
     "person",
     "Rocketbox"
    ],
-   "size": 2624436,
-   "md5": "d61fae72e9a1ae2fc88006e7f6e24618",
+   "size": 2624440,
+   "md5": "a00f6a16c85f1104e28aa32feefb2bac",
    "avatar": "Male_Adult_05+Female_Adult_11",
    "animation": ""
   },
@@ -1032,29 +1032,8 @@
     "Rocketbox"
    ],
    "size": 2216032,
-   "md5": "ca49d4a428e558af7fa1e9c7457a8e6f",
+   "md5": "b33a8d34fd028fb2b5ebc24fbb97b9ad",
    "avatar": "Business_Male_02+Business_Female_01",
-   "animation": ""
-  },
-  {
-   "id": "couple-hug",
-   "name": "Couple hugging",
-   "names": {
-    "ca": "Parella abraçada",
-    "es": "Pareja abrazada"
-   },
-   "categories": [
-    "Groups",
-    "Standing"
-   ],
-   "tags": [
-    "people",
-    "person",
-    "Rocketbox"
-   ],
-   "size": 2034116,
-   "md5": "e836453ceabfdf500c5ceed5fa37ae73",
-   "avatar": "Male_Adult_14+Female_Adult_07",
    "animation": ""
   },
   {
@@ -1073,8 +1052,8 @@
     "person",
     "Rocketbox"
    ],
-   "size": 1996568,
-   "md5": "82907d75be365c72ce27756d54b4878e",
+   "size": 1996572,
+   "md5": "73303a48d2b5c612b86faae6d98529d8",
    "avatar": "Female_Adult_01+Male_Child_01",
    "animation": ""
   },
