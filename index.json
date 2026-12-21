@@ -670,8 +670,8 @@
     "person",
     "Rocketbox"
    ],
-   "size": 1218916,
-   "md5": "f5f3577e7c9e3838d3241c7c42a8c3a2",
+   "size": 1218072,
+   "md5": "c815f3b7cecccc2a1a89ee5af0e3e1b8",
    "avatar": "Female_Adult_08",
    "animation": "f_crouch_gestic"
   },
@@ -733,8 +733,8 @@
     "person",
     "Rocketbox"
    ],
-   "size": 695088,
-   "md5": "71814f90c36b91cc2dde8b09abd34adc",
+   "size": 695072,
+   "md5": "ac64ce38f72670f0f55e428b84465d4a",
    "avatar": "Sports_Female_01",
    "animation": "f_idle_neutral_01"
   },
@@ -754,8 +754,8 @@
     "person",
     "Rocketbox"
    ],
-   "size": 624276,
-   "md5": "073656da92371ad5b19dc4915f90a98d",
+   "size": 624252,
+   "md5": "e0d43c6456f4adad5d659cdb532fb5bc",
    "avatar": "Sports_Male_01",
    "animation": "m_gestic_listen_neutral_01"
   },
@@ -775,8 +775,8 @@
     "person",
     "Rocketbox"
    ],
-   "size": 695108,
-   "md5": "d83dc5e63792c4150998edc991ce5cb0",
+   "size": 695000,
+   "md5": "1710b311d0b6712a5fa7e10741ec8f37",
    "avatar": "Sports_Female_01",
    "animation": "f_idle_neutral_01"
   },
@@ -796,8 +796,8 @@
     "person",
     "Rocketbox"
    ],
-   "size": 1169704,
-   "md5": "4bbc40b8d1195f48143f8d484de05673",
+   "size": 1179212,
+   "md5": "e5c6ba24001df9b8143623a680c65bef",
    "avatar": "Female_Adult_13",
    "animation": "f_idle_neutral_01"
   },
@@ -817,8 +817,8 @@
     "person",
     "Rocketbox"
    ],
-   "size": 739988,
-   "md5": "d4ce9b642156cd2037f6afe2746deb49",
+   "size": 739972,
+   "md5": "02266b95ab6dcf01edb5a0c25328b79e",
    "avatar": "Male_Adult_12",
    "animation": "m_gestic_listen_neutral_01"
   }
