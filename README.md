@@ -7,7 +7,7 @@ Light 3D people (0.6 to 1.6 MB each, under 9,000 triangles) to give scale and li
 - `people/` – one `.glb` each, in metres, feet on the ground, already posed (no skeleton).
 - `walk/` – the people who walk or run, again, with a skeleton and their walking cycle (it steps in place). Render Studio moves them in a video.
 - `thumbs/` – a picture of each.
-- `index.json` – the list: names (English, and the 20 other languages of IngeTrazo; automatic translations except Catalan and Spanish), categories, size and checksum, the avatar and animation each comes from, and for a walking person its walking version (size, checksum, and the cycle: frames, frames per second, stride and speed).
+- `index.json` – the list: names (English, and the 20 other languages of IngeTrazo; automatic translations, not reviewed by native speakers), categories, size and checksum, the avatar and animation each comes from, and for a walking person its walking version (size, checksum, and the cycle: frames, frames per second, stride and speed).
 
 ## Where they come from
 
