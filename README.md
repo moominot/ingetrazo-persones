@@ -1,6 +1,6 @@
 # People for IngeTrazo
 
-Light 3D people (0.6 to 1.6 MB each, under 9,000 triangles) to give scale and life to architectural drawings: forty-three standing, walking, sitting, crouching and lying, with children running and playing and people dancing; four pairs (hand in hand, a handshake, a mother and her son, a man walking his dog); and two dogs, standing and walking. The **Library** extension of IngeTrazo can list them and fetch each one when it is used.
+Light 3D people (0.6 to 1.6 MB each, under 9,000 triangles) to give scale and life to architectural drawings: forty-three standing, walking, sitting, crouching and lying, with children running and playing and people dancing; four pairs (hand in hand, a handshake, a mother and her son, a man walking his dog); and twenty-seven animals: two dogs, standing and walking, and the farm and other animals of Rocketbox (cows, a bull, a pig, goats, a sheep, horses, a donkey, camels, a roe deer, hens, a rooster, ducks, geese and a sparrow). The **Library** extension of IngeTrazo can list them and fetch each one when it is used.
 
 ![The people](preview.jpg)
 

@@ -1161,6 +1161,489 @@
    "md5": "48798c5e0dbf3d3d214d36e90e8f07dd",
    "avatar": "Dog_GermanShepard_01",
    "animation": ""
+  },
+  {
+   "id": "hen-brown",
+   "name": "Brown hen",
+   "names": {
+    "ca": "Gallina rossa",
+    "es": "Gallina marrón"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "hen",
+    "Rocketbox"
+   ],
+   "size": 101780,
+   "md5": "f7a538f033f8f911a27ebea940bf23bf",
+   "avatar": "Bird_Chicken_Brown_01",
+   "animation": ""
+  },
+  {
+   "id": "hen-white",
+   "name": "White hen",
+   "names": {
+    "ca": "Gallina blanca",
+    "es": "Gallina blanca"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "hen",
+    "Rocketbox"
+   ],
+   "size": 100248,
+   "md5": "fb6afe8bd99139fea73ea7e6af690a11",
+   "avatar": "Bird_Chicken_White_01",
+   "animation": ""
+  },
+  {
+   "id": "rooster",
+   "name": "Rooster",
+   "names": {
+    "ca": "Gall",
+    "es": "Gallo"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "rooster",
+    "Rocketbox"
+   ],
+   "size": 95240,
+   "md5": "ecc04c6a7b360327c89f0cd313b548c6",
+   "avatar": "Bird_Rooster_Brown_01",
+   "animation": ""
+  },
+  {
+   "id": "duck-female",
+   "name": "Duck (female)",
+   "names": {
+    "ca": "Ànec (femella)",
+    "es": "Pato (hembra)"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "duck",
+    "Rocketbox"
+   ],
+   "size": 118072,
+   "md5": "e0522a6e53406c2c49dac673f1e2a7bc",
+   "avatar": "Bird_Duck_Female_01",
+   "animation": ""
+  },
+  {
+   "id": "duck-male",
+   "name": "Duck (male)",
+   "names": {
+    "ca": "Ànec (mascle)",
+    "es": "Pato (macho)"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "duck",
+    "Rocketbox"
+   ],
+   "size": 95508,
+   "md5": "ecc40dc7ebc83af9f3e65dac320d4a54",
+   "avatar": "Bird_Duck_Male_01",
+   "animation": ""
+  },
+  {
+   "id": "goose-grey",
+   "name": "Grey goose",
+   "names": {
+    "ca": "Oca grisa",
+    "es": "Oca gris"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "goose",
+    "Rocketbox"
+   ],
+   "size": 101584,
+   "md5": "73ee693c2ab4634bf138c3a8c7e8893e",
+   "avatar": "Bird_Goose_Grey_01",
+   "animation": ""
+  },
+  {
+   "id": "goose-white",
+   "name": "White goose",
+   "names": {
+    "ca": "Oca blanca",
+    "es": "Oca blanca"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "goose",
+    "Rocketbox"
+   ],
+   "size": 81680,
+   "md5": "ed5f25d6574eeadd0a8a3e8fad5b0ec4",
+   "avatar": "Bird_Goose_White_01",
+   "animation": ""
+  },
+  {
+   "id": "sparrow",
+   "name": "Sparrow",
+   "names": {
+    "ca": "Pardal",
+    "es": "Gorrión"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "sparrow",
+    "Rocketbox"
+   ],
+   "size": 430120,
+   "md5": "eb0ef3c2f23ab7e503dd0982e95d2fef",
+   "avatar": "Bird_Sparrow_01",
+   "animation": ""
+  },
+  {
+   "id": "cow-brown",
+   "name": "Brown and white cow",
+   "names": {
+    "ca": "Vaca rossa i blanca",
+    "es": "Vaca marrón y blanca"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "cow",
+    "Rocketbox"
+   ],
+   "size": 253672,
+   "md5": "46d29f2434ead7e2618f9280b3ad6312",
+   "avatar": "Cow_Brown_01",
+   "animation": ""
+  },
+  {
+   "id": "cow-black",
+   "name": "Black and white cow",
+   "names": {
+    "ca": "Vaca negra i blanca",
+    "es": "Vaca negra y blanca"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "cow",
+    "Rocketbox"
+   ],
+   "size": 201764,
+   "md5": "1506ea5f0004bb0bd44c4354c7c2d7c9",
+   "avatar": "Cow_Black_01",
+   "animation": ""
+  },
+  {
+   "id": "bull",
+   "name": "Bull",
+   "names": {
+    "ca": "Toro",
+    "es": "Toro"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "bull",
+    "Rocketbox"
+   ],
+   "size": 223104,
+   "md5": "3fb6d25fab344e11371151ce7d2dc411",
+   "avatar": "Bull_Brown_01",
+   "animation": ""
+  },
+  {
+   "id": "pig",
+   "name": "Pig",
+   "names": {
+    "ca": "Porc",
+    "es": "Cerdo"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "pig",
+    "Rocketbox"
+   ],
+   "size": 282304,
+   "md5": "708e0a349c16e8b158f4daca52675238",
+   "avatar": "Pig_Pink_01",
+   "animation": ""
+  },
+  {
+   "id": "goat-brown",
+   "name": "Brown goat",
+   "names": {
+    "ca": "Cabra rossa",
+    "es": "Cabra marrón"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "goat",
+    "Rocketbox"
+   ],
+   "size": 275164,
+   "md5": "7b37a479fb9fd6aa5be23bff6d69386f",
+   "avatar": "Goat_Brown_01",
+   "animation": ""
+  },
+  {
+   "id": "goat-white",
+   "name": "White goat",
+   "names": {
+    "ca": "Cabra blanca",
+    "es": "Cabra blanca"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "goat",
+    "Rocketbox"
+   ],
+   "size": 288680,
+   "md5": "583cf92b77a1fe27914b66ae24214d0a",
+   "avatar": "Goat_White_01",
+   "animation": ""
+  },
+  {
+   "id": "sheep",
+   "name": "Sheep",
+   "names": {
+    "ca": "Ovella",
+    "es": "Oveja"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "sheep",
+    "Rocketbox"
+   ],
+   "size": 253068,
+   "md5": "283b742ab59a2c7b6214956546f58cfe",
+   "avatar": "Sheep_White_01",
+   "animation": ""
+  },
+  {
+   "id": "horse-brown",
+   "name": "Brown horse",
+   "names": {
+    "ca": "Cavall bru",
+    "es": "Caballo castaño"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "horse",
+    "Rocketbox"
+   ],
+   "size": 158100,
+   "md5": "7d13c9db81681a375112690d2ab72c7f",
+   "avatar": "Horse_Brown_01",
+   "animation": ""
+  },
+  {
+   "id": "horse-light-brown",
+   "name": "Light brown horse",
+   "names": {
+    "ca": "Cavall alatat",
+    "es": "Caballo alazán"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "horse",
+    "Rocketbox"
+   ],
+   "size": 207036,
+   "md5": "cdf5b4f5bbc770c7272e6ba9ee8630c9",
+   "avatar": "Horse_LightBrown_01",
+   "animation": ""
+  },
+  {
+   "id": "horse-brown-saddled",
+   "name": "Brown horse with saddle",
+   "names": {
+    "ca": "Cavall bru amb sella",
+    "es": "Caballo castaño con silla"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "horse",
+    "Rocketbox"
+   ],
+   "size": 259028,
+   "md5": "8969387b797229e169d35580199decbf",
+   "avatar": "Horse_Brown_Saddle_01",
+   "animation": ""
+  },
+  {
+   "id": "horse-light-brown-saddled",
+   "name": "Light brown horse with saddle",
+   "names": {
+    "ca": "Cavall alatat amb sella",
+    "es": "Caballo alazán con silla"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "horse",
+    "Rocketbox"
+   ],
+   "size": 304328,
+   "md5": "ebe3bcf1844306f71f21e265ccac50e0",
+   "avatar": "Horse_LightBrown_Saddle_01",
+   "animation": ""
+  },
+  {
+   "id": "donkey",
+   "name": "Donkey",
+   "names": {
+    "ca": "Ase",
+    "es": "Burro"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "donkey",
+    "Rocketbox"
+   ],
+   "size": 233736,
+   "md5": "20dfe79b333d22e7eeb4633e18f73ce1",
+   "avatar": "Donkey_Grey_01",
+   "animation": ""
+  },
+  {
+   "id": "dromedary",
+   "name": "Dromedary",
+   "names": {
+    "ca": "Dromedari",
+    "es": "Dromedario"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "camel",
+    "Rocketbox"
+   ],
+   "size": 260740,
+   "md5": "7b324bfa075d8c7c8e214758ec9ff7d5",
+   "avatar": "Camel_OneHump_01",
+   "animation": ""
+  },
+  {
+   "id": "camel",
+   "name": "Bactrian camel",
+   "names": {
+    "ca": "Camell de dues gepes",
+    "es": "Camello bactriano"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "camel",
+    "Rocketbox"
+   ],
+   "size": 291496,
+   "md5": "c56e484ce11aa071ed4de657ba232645",
+   "avatar": "Camel_TwoHump_01",
+   "animation": ""
+  },
+  {
+   "id": "roe-deer",
+   "name": "Roe deer",
+   "names": {
+    "ca": "Cabirol",
+    "es": "Corzo"
+   },
+   "categories": [
+    "Animals",
+    "Standing"
+   ],
+   "tags": [
+    "animal",
+    "deer",
+    "Rocketbox"
+   ],
+   "size": 235188,
+   "md5": "a6d5871ab7758ee7e368bfcf95f284af",
+   "avatar": "Deer_Roe_Tabby_01",
+   "animation": ""
   }
  ]
 }
